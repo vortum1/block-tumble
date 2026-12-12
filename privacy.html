@@ -22,7 +22,7 @@ p,ul{margin:8px 0}ul{padding-left:22px}a{color:var(--accent)}nav{display:flex;fl
 <ul>
 <li>Oynamak için hesap açman gerekmez. Google hesabını bağlamak isteğe bağlıdır.</li>
 <li>Telefon numaranı veya konumunu istemeyiz.</li>
-<li>Sunucuya yalnızca aşağıda yazan çevrimiçi sıralama bilgisi ve, bağlarsan, hesap bilgin gider.</li>
+<li>Sunucuya yalnızca aşağıda yazan çevrimiçi sıralama bilgisi ve, bağlarsan, hesap bilgin ile ilerlemen gider.</li>
 </ul>
 <h2>Telefonunda kalanlar</h2>
 <p>Google hesabını bağlamadıysan oyun ilerlemeni yalnızca senin telefonunda saklar:</p>
@@ -31,7 +31,7 @@ p,ul{margin:8px 0}ul{padding-left:22px}a{color:var(--accent)}nav{display:flex;fl
 <li>jetonların ve aldığın görünümler</li>
 <li>ayarların ve isteğe bağlı olarak yazdığın oyuncu adı</li>
 </ul>
-<p>Bunları biz göremeyiz. Ayarlar → "Rekorları sıfırla" ile silebilirsin. Oyunu kaldırınca hepsi silinir.</p>
+<p>Bunları biz göremeyiz. Rekorlarını Ayarlar → "Rekorları sıfırla" ile silebilirsin. Oyunu kaldırınca hepsi telefondan silinir. Telefonunda Google yedeklemesi açıksa Android, ilerlemeni senin Google hesabındaki yedeğe de koyabilir; o yedeği yalnızca sen görürsün ve telefonunun ayarlarından silebilirsin.</p>
 <h2>Çevrimiçi sıralama</h2>
 <p>Sıralama sekmesinde diğer oyuncularla yarışabilmen için oyun, bir oyun bitince ya da sıralamayı açınca şunları sunucuya gönderir:</p>
 <ul>
@@ -44,6 +44,7 @@ p,ul{margin:8px 0}ul{padding-left:22px}a{color:var(--accent)}nav{display:flex;fl
 <li><strong>Nerede:</strong> Supabase altyapısında, Almanya'daki (Frankfurt) bir sunucuda. Bağlantı şifrelidir (HTTPS).</li>
 <li><strong>Ne kadar süre:</strong> Sen silene kadar.</li>
 <li><strong>Nasıl silinir:</strong> Ayarlar → "Rekorları sıfırla" sıralamadaki satırını da siler. Ya da aşağıdaki adrese yaz.</li>
+<li><strong>Kötüye kullanıma karşı:</strong> Sunucu, art arda çok fazla istek gelmesini önlemek için internet adresinin (IP) geri çevrilemeyen bir özetini yaklaşık bir gün tutar, sonra siler.</li>
 <li>Bu bilgiler satılmaz, reklam için kullanılmaz ve kimseyle paylaşılmaz.</li>
 </ul>
 <h2>Google hesabını bağlarsan (isteğe bağlı)</h2>
@@ -59,13 +60,15 @@ p,ul{margin:8px 0}ul{padding-left:22px}a{color:var(--accent)}nav{display:flex;fl
 <li><strong>Nasıl silinir:</strong> Profil → Hesap → "Hesabı sil". Hesabın, buluttaki kaydın ve sıralamadaki satırın hemen silinir. Oyun artık sende yoksa aşağıdaki adrese, bağladığın e-postadan yaz; 30 gün içinde sileriz.</li>
 <li>"Çıkış yap" yalnızca bu telefondaki bağlantıyı kapatır, buluttaki kayıt kalır.</li>
 </ul>
+<h2>Dil indirme</h2>
+<p>Türkçe, İngilizce ve İspanyolca oyunun içindedir. Başka bir dil seçersen ya da telefonun o dildeyse oyun, yalnızca o dilin metinlerini GitHub Pages'ten (GitHub, Inc.) indirir. Bu sırada, her internet sitesinde olduğu gibi, GitHub internet adresini (IP) görür. Adın, skorun veya başka bir bilgin gönderilmez. İnen dil telefonunda kalır.</p>
 <h2>Reklamlar ve satın almalar</h2>
 <p>Bu sürüm bir test sürümüdür. İçinde <strong>gerçek reklam ve gerçek ödeme yoktur</strong>:</p>
 <ul>
 <li>"Test reklamı" yazan ekranlar sadece birkaç saniyelik bir örnektir. Hiçbir reklam şirketine bağlanmaz.</li>
 <li>"Test satın alma" ekranlarında para alınmaz, hiçbir ödeme bilgisi istenmez.</li>
 </ul>
-<p>İnternet yalnızca çevrimiçi sıralama ve Google hesabını bağladıysan kayıt için kullanılır.</p>
+<p>İnternet yalnızca çevrimiçi sıralama, dil indirme ve Google hesabını bağladıysan kayıt için kullanılır.</p>
 <p>Gerçek reklamlar (Google AdMob) veya Google Play ödemeleri eklenirse, bu politika <strong>önce</strong> güncellenir ve hangi verilerin neden kullanıldığı burada yazar.</p>
 <h2>Çocuklar</h2>
 <p>Block Tumble 13 yaşından küçük çocuklara yönelik değildir. Bu yaştaki çocuklardan bilerek bilgi toplamayız.</p>
@@ -82,7 +85,7 @@ p,ul{margin:8px 0}ul{padding-left:22px}a{color:var(--accent)}nav{display:flex;fl
 <ul>
 <li>You do not need an account to play. Linking your Google account is optional.</li>
 <li>We do not ask for your phone number or location.</li>
-<li>The only things sent to a server are the online leaderboard information and, if you link it, the account information described below.</li>
+<li>The only things sent to a server are the online leaderboard information and, if you link it, the account information and progress described below.</li>
 </ul>
 <h2>What stays on your phone</h2>
 <p>Unless you link a Google account, the game keeps your progress on your phone only:</p>
@@ -91,7 +94,7 @@ p,ul{margin:8px 0}ul{padding-left:22px}a{color:var(--accent)}nav{display:flex;fl
 <li>your coins and the skins you own</li>
 <li>your settings, and the player name if you choose to type one</li>
 </ul>
-<p>We cannot see any of it. You can delete it in Settings → "Reset records". Uninstalling the game deletes all of it.</p>
+<p>We cannot see any of it. You can delete your records in Settings → "Reset records". Uninstalling the game deletes all of it from the phone. If Google backup is on for your phone, Android may also keep your progress in the backup in your own Google account; only you can see that backup, and you can delete it in your phone's settings.</p>
 <h2>Online leaderboard</h2>
 <p>So you can compete with other players on the Ranks tab, the game sends the following to a server when a run ends or when you open the leaderboard:</p>
 <ul>
@@ -104,6 +107,7 @@ p,ul{margin:8px 0}ul{padding-left:22px}a{color:var(--accent)}nav{display:flex;fl
 <li><strong>Where:</strong> on Supabase infrastructure, on a server in Germany (Frankfurt). The connection is encrypted (HTTPS).</li>
 <li><strong>How long:</strong> until you delete it.</li>
 <li><strong>How to delete it:</strong> Settings → "Reset records" also removes your line from the leaderboard. Or write to the address below.</li>
+<li><strong>Against abuse:</strong> to stop floods of requests, the server keeps a scrambled form of your internet (IP) address that cannot be turned back, for about a day, then deletes it.</li>
 <li>This information is not sold, not used for ads and not shared with anyone.</li>
 </ul>
 <h2>If you link your Google account (optional)</h2>
@@ -119,13 +123,15 @@ p,ul{margin:8px 0}ul{padding-left:22px}a{color:var(--accent)}nav{display:flex;fl
 <li><strong>How to delete it:</strong> Profile → Account → "Delete account". Your account, your cloud save and your line on the leaderboard are deleted right away. If you no longer have the game, write to the address below from the email you linked; we delete it within 30 days.</li>
 <li>"Sign out" only closes the link on this phone; the cloud save stays.</li>
 </ul>
+<h2>Language downloads</h2>
+<p>Turkish, English and Spanish are part of the game. If you pick another language, or your phone is set to one, the game downloads only that language's texts from GitHub Pages (GitHub, Inc.). As with any website, GitHub sees your internet (IP) address while doing so. Your name, score or any other information is not sent. The language then stays on your phone.</p>
 <h2>Ads and purchases</h2>
 <p>This is a test version. It has <strong>no real ads and no real payments</strong>:</p>
 <ul>
 <li>Screens marked "Test ad" are a short sample only. They do not connect to any ad company.</li>
 <li>"Test purchase" screens charge nothing and ask for no payment details.</li>
 </ul>
-<p>The internet is used only for the online leaderboard and, if you link a Google account, for saving your progress.</p>
+<p>The internet is used only for the online leaderboard, language downloads and, if you link a Google account, for saving your progress.</p>
 <p>If real ads (Google AdMob) or Google Play payments are added, this policy will be updated <strong>first</strong>, saying what data is used and why.</p>
 <h2>Children</h2>
 <p>Block Tumble is not directed at children under 13. We do not knowingly collect information from them.</p>
@@ -142,7 +148,7 @@ p,ul{margin:8px 0}ul{padding-left:22px}a{color:var(--accent)}nav{display:flex;fl
 <ul>
 <li>No necesitas una cuenta para jugar. Vincular tu cuenta de Google es opcional.</li>
 <li>No te pedimos tu número de teléfono ni tu ubicación.</li>
-<li>Lo único que se envía a un servidor es la información del ranking online y, si la vinculas, la de tu cuenta, como se describe abajo.</li>
+<li>Lo único que se envía a un servidor es la información del ranking online y, si la vinculas, la de tu cuenta y tu progreso, como se describe abajo.</li>
 </ul>
 <h2>Lo que se queda en tu teléfono</h2>
 <p>Si no vinculas una cuenta de Google, el juego guarda tu progreso solo en tu teléfono:</p>
@@ -151,7 +157,7 @@ p,ul{margin:8px 0}ul{padding-left:22px}a{color:var(--accent)}nav{display:flex;fl
 <li>tus monedas y los aspectos que tienes</li>
 <li>tus ajustes, y el nombre de jugador si decides escribir uno</li>
 </ul>
-<p>Nosotros no podemos verlo. Puedes borrarlo en Ajustes → "Borrar récords". Al desinstalar el juego se borra todo.</p>
+<p>Nosotros no podemos verlo. Puedes borrar tus récords en Ajustes → "Borrar récords". Al desinstalar el juego se borra todo del teléfono. Si tu teléfono tiene activada la copia de seguridad de Google, Android también puede guardar tu progreso en la copia de tu propia cuenta de Google; solo tú puedes verla y puedes borrarla en los ajustes del teléfono.</p>
 <h2>Ranking online</h2>
 <p>Para que puedas competir con otros jugadores en la pestaña de ranking, el juego envía lo siguiente a un servidor cuando termina una partida o cuando abres el ranking:</p>
 <ul>
@@ -164,6 +170,7 @@ p,ul{margin:8px 0}ul{padding-left:22px}a{color:var(--accent)}nav{display:flex;fl
 <li><strong>Dónde:</strong> en la infraestructura de Supabase, en un servidor en Alemania (Fráncfort). La conexión está cifrada (HTTPS).</li>
 <li><strong>Cuánto tiempo:</strong> hasta que lo borres.</li>
 <li><strong>Cómo borrarlo:</strong> Ajustes → "Borrar récords" también quita tu línea del ranking. O escribe a la dirección de abajo.</li>
+<li><strong>Contra abusos:</strong> para frenar avalanchas de solicitudes, el servidor guarda durante aproximadamente un día un resumen irreversible de tu dirección de internet (IP) y luego lo borra.</li>
 <li>Esta información no se vende, no se usa para anuncios y no se comparte con nadie.</li>
 </ul>
 <h2>Si vinculas tu cuenta de Google (opcional)</h2>
@@ -179,13 +186,15 @@ p,ul{margin:8px 0}ul{padding-left:22px}a{color:var(--accent)}nav{display:flex;fl
 <li><strong>Cómo borrarlo:</strong> Perfil → Cuenta → "Eliminar cuenta". Tu cuenta, tu partida en la nube y tu línea del ranking se borran al momento. Si ya no tienes el juego, escribe a la dirección de abajo desde el correo que vinculaste; lo borramos en un plazo de 30 días.</li>
 <li>"Cerrar sesión" solo cierra el vínculo en este teléfono; la partida en la nube se queda.</li>
 </ul>
+<h2>Descarga de idiomas</h2>
+<p>El turco, el inglés y el español vienen con el juego. Si eliges otro idioma, o tu teléfono está en otro idioma, el juego descarga solo los textos de ese idioma desde GitHub Pages (GitHub, Inc.). Como en cualquier sitio web, GitHub ve entonces tu dirección de internet (IP). No se envía tu nombre, tu puntuación ni ningún otro dato. Después, el idioma se queda en tu teléfono.</p>
 <h2>Anuncios y compras</h2>
 <p>Esta es una versión de prueba. <strong>No tiene anuncios reales ni pagos reales</strong>:</p>
 <ul>
 <li>Las pantallas marcadas como "Anuncio de prueba" son solo una muestra corta. No se conectan con ninguna empresa de anuncios.</li>
 <li>Las pantallas de "Compra de prueba" no cobran nada ni piden datos de pago.</li>
 </ul>
-<p>Internet se usa solo para el ranking online y, si vinculas una cuenta de Google, para guardar tu progreso.</p>
+<p>Internet se usa solo para el ranking online, la descarga de idiomas y, si vinculas una cuenta de Google, para guardar tu progreso.</p>
 <p>Si se añaden anuncios reales (Google AdMob) o pagos de Google Play, esta política se actualizará <strong>antes</strong>, explicando qué datos se usan y por qué.</p>
 <h2>Niños</h2>
 <p>Block Tumble no está dirigido a menores de 13 años. No recogemos a sabiendas información de ellos.</p>
